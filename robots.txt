@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://kyrnlzefrat.github.io/al-folio/sitemap.xml
+Sitemap: https://kyrnlzefrat.github.io/sitemap.xml
