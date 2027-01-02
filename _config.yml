@@ -340,7 +340,8 @@ jekyll-archives:
 
 display_tags: [] # these tags will be displayed on the front page of your blog
 display_categories: # these categories will be displayed on the front page of your blog
-  - Math Notes
+  - Optimal Transport Notes
+  - Random Matrices Notes
 
 # -----------------------------------------------------------------------------
 # Jekyll Scholar
