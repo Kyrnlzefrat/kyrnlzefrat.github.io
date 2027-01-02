@@ -7,4 +7,4 @@ overrides:
     upstream_path: _sass/_themes.scss
     upstream_sha256: b581e43dcfbf21c14f388e2b585474c886fad62f6b5a0444f7832e7f69745f1f
     local_sha256: a698bf2c482536f8bdd73ff33616e64ead4f8899a588da0f54be0167928e24d7
-    acknowledged_at: '2027-01-02'
+    acknowledged_at: "2027-01-02"
