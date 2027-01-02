@@ -11,6 +11,9 @@
   "features": {
     "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
       "packages": "build-essential,imagemagick,inotify-tools,jupyter-nbconvert,procps,ruby-full,zlib1g-dev"
+    },
+      "ghcr.io/devcontainers/features/node:2": {
+      "version": "22"
     }
   },
 
